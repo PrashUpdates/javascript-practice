@@ -18,5 +18,3 @@ funtion checkInput(val){
 }
 
 checkInput(num);
-
-i am prash
