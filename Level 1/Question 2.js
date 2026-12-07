@@ -17,5 +17,5 @@ funtion checkInput(val){
   }
 }
 
-checkInput(num);
+checkInput(num);1
 
