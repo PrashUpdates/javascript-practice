@@ -19,22 +19,19 @@ checkInput(NaN);
 checkInput("42");
 */
 
-function checkInput(val){
+function checkInput(val) {
   if (typeof val === "number") {
     if (!Number.isNaN(val)) {
-      console.log("Valid number")
-    }else{
-      console.log("Not a valid number")
+      console.log("Valid number");
+    } else {
+      console.log("Not a valid number");
     }
-  }
-  else if(val === null) {
+  } else if (val === null) {
     console.log("Null value");
-  } else if(val === undefined) {
+  } else if (val === undefined) {
     console.log("Undefined value");
-  } else if(Number.isNaN(val)) {
-    console.log("Not a valid number")
   } else {
-    console.log("Other type")
+    console.log("Other type");
   }
 }
 
