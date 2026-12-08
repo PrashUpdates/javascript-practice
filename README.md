@@ -51,6 +51,23 @@ The core building blocks of JavaScript: storing data, making decisions and repea
 | 6 | Loops | `for`, `while`, `do...while`, `for...of`, `for...in`, `break`, `continue` |
 | 7 | Basic String & Number Handling | `length`, casing, basic math and rounding, `NaN`, `Number` |
 
+<p align="center">
+  <a href="./Level%201/"><img src="https://img.shields.io/badge/Open%20Level%201-View%20All%20Questions%20%E2%86%92-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Open Level 1 questions" /></a>
+</p>
+
+---
+
+## How to Practice
+
+1. **Read** the question carefully and make sure you understand what is being asked
+2. **Think first:** plan your approach and the logic before writing any code
+3. **Solve it yourself,** without looking at a solution
+4. **Test** your code with different inputs, including edge cases
+5. **Compare and improve** only after you have a working answer of your own
+
+> [!TIP]
+> Solve every question on your own first. Building the logic yourself, even when it is hard, is what makes you a better programmer. Struggling with a problem is part of learning, so give your brain time to work before looking for help.
+
 ---
 
 ## Repository Goals
